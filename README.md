@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **Anything**
 
-- 📫 How to reach me <a href="mailto:alyashrafaly1">email</a>
+- 📫 How to reach me <a href="mailto:alyashrafaly1@gmail.com">email</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
