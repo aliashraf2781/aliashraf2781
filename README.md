@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://twitter.com/aliashraf2781" target="blank"><img src="https://img.shields.io/twitter/follow/aliashraf2781?logo=twitter&style=for-the-badge" alt="aliashraf2781" /></a> </p>
 
-- 🌱 I’m currently learning **Next Js**
+- 🌱 I’m a **Front-end developer**
 
 - 💬 Ask me about **Anything**
 
@@ -13,8 +13,6 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://codepen.io/aliashraf2781" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="aliashraf2781" height="30" width="40" /></a>
-<a href="https://twitter.com/aliashraf2781" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="aliashraf2781" height="30" width="40" /></a>
 <a href="https://fb.com/ali.ashraf2781" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ali.ashraf2781" height="30" width="40" /></a>
 <a href="https://instagram.com/ali_ashraf880" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ali_ashraf880" height="30" width="40" /></a>
 </p>
