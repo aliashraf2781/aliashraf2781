@@ -1,27 +1,42 @@
-<h1 align="center">Hi 👋, I'm Ali Ashraf</h1>
-<h3 align="center">A passionate frontend developer</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aliashraf2781&label=Profile%20views&color=0e75b6&style=flat" alt="aliashraf2781" /> </p>
-
-<p align="left"> <a href="https://twitter.com/aliashraf2781" target="blank"><img src="https://img.shields.io/twitter/follow/aliashraf2781?logo=twitter&style=for-the-badge" alt="aliashraf2781" /></a> </p>
-
-- 🌱 I’m a **Front-end developer**
-
-- 💬 Ask me about **Anything**
-
-- 📫 How to reach me <a href="mailto:alyashrafaly1@gmail.com">email</a>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/ali.ashraf2781" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ali.ashraf2781" height="30" width="40" /></a>
-<a href="https://instagram.com/ali_ashraf880" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ali_ashraf880" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Ali Ashraf — Front-End Developer" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+Front-end developer based in Mansoura, Egypt. FCIS Mansoura University graduate.
+I build web apps and dashboards with React, Next.js, and TypeScript, mostly bilingual Arabic (RTL) and English interfaces.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aliashraf2781&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="aliashraf2781" /></p>
+[Email](mailto:alyashrafaly1@gmail.com) · [X](https://twitter.com/aliashraf2781) · [Facebook](https://fb.com/ali.ashraf2781) · [Instagram](https://instagram.com/ali_ashraf880)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aliashraf2781&show_icons=true&theme=tokyonight&bg_color=000000&hide_border=true&cache_seconds=1804&locale=en" alt="aliashraf2781" /></p>
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aliashraf2781&theme=dark" alt="aliashraf2781" /></p>
+## Projects
+
+| Project | What it is | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Edara** | Bilingual (Arabic/English) education management app and services portal | React, TypeScript, Vite, Tailwind CSS, TanStack Query | [Live](https://edara-landing.vercel.app) · [Code](https://github.com/aliashraf2781/edara) |
+| **Link Shortener** | URL shortener with click analytics and QR code generation | Next.js, TypeScript, NextAuth, Recharts, Zustand | [Live](https://link-shortener-view.vercel.app) · [Code](https://github.com/aliashraf2781/link-shortener-view) |
+| **Aqdi Dashboard** | Arabic RTL employee and contract dashboard with rich-text editing and PDF/Excel export | React, Vite, Radix UI, TipTap, Vitest | [Code](https://github.com/aliashraf2781/aqdi-employee-dashboard-vite) |
+| **Modified Car Lights** | Bilingual automotive lighting storefront backed by Supabase | React, TypeScript, Vite, Supabase, i18next | [Live](https://modified-cars-lights-six.vercel.app) · [Code](https://github.com/aliashraf2781/modified-cars-lights) |
+
+## Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,sass,redux,supabase,vitest,git,figma,flutter,py&theme=dark&perline=14" alt="Tech Stack" />
+</p>
+
+- **Core:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Sass
+- **State & Data:** TanStack Query, Zustand, Redux Toolkit, React Hook Form, Zod, Supabase
+- **UI, Motion & Testing:** Radix UI, MUI, Framer Motion, GSAP, Vitest, Figma
+
+## Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aliashraf2781&show_icons=true&bg_color=090D16&border_color=1E293B&title_color=38BDF8&icon_color=A855F7&text_color=E2E8F0&border_radius=12" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliashraf2781&layout=compact&bg_color=090D16&border_color=1E293B&title_color=38BDF8&text_color=E2E8F0&border_radius=12" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aliashraf2781&background=090D16&border=1E293B&stroke=1E293B&ring=06B6D4&fire=A855F7&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="GitHub Streak" />
+</p>
